@@ -1,0 +1,6 @@
+{
+  "required_fields": ["asset_id", "asset_type", "domain", "status"],
+  "allowed_domains": ["Telecom", "Utility_Water", "Utility_Power"],
+  "allowed_statuses": ["Active", "Planned", "Decommissioned"],
+  "snap_tolerance_meters": 1.0
+}

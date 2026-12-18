@@ -1,0 +1,6 @@
+asset_id,rule,severity,details
+FBR-03,INVALID_STATUS,HIGH,Invalid status 'UnknownStatus'
+PIP-01,OWNER_MISSING,MEDIUM,Owner attribute is null/empty
+FBR-04,END_NODE_DISCONNECTED,MEDIUM,End point is 32.02m from nearest node (tolerance=1.0m)
+PIP-02,INVALID_GEOMETRY,HIGH,Geometry failed OGC validity check
+PIP-02,ZERO_LENGTH_LINE,HIGH,Line length is 0 meters
